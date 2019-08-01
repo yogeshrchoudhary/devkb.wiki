@@ -6,6 +6,7 @@
 * [Kris Kowal's Q](https://github.com/kriskowal/q)
 * [Hands-on Azure ML, IoT, Stream Analytics](https://docs.microsoft.com/en-gb/learn/modules/build-ml-model-with-azure-stream-analytics/)
 * [Create and publish NuGet packages](https://docs.microsoft.com/en-us/nuget/quickstart/create-and-publish-a-package-using-visual-studio-net-framework)
+* [ARM deployment](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-manager-quickstart-create-templates-use-the-portal)
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
