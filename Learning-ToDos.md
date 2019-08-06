@@ -11,4 +11,4 @@
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
-* [Mark Heath Docker video](https://www.youtube.com/watch?v=7CnXXpOz1MU) and [Docker Docs](https://docs.docker.com/engine/examples/dotnetcore/#create-a-dockerfile-for-an-aspnet-core-application) and [Mark Heath article](https://markheath.net/post/four-ways-to-deploy-aspnet-core-website-in-azure)
+* [Mark Heath Docker video](https://www.youtube.com/watch?v=7CnXXpOz1MU) and [Docker Docs](https://docs.docker.com/engine/examples/dotnetcore/#create-a-dockerfile-for-an-aspnet-core-application) and [Mark Heath Docker article](https://markheath.net/post/four-ways-to-deploy-aspnet-core-website-in-azure)
