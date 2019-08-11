@@ -7,8 +7,20 @@ Base classes for creating your own custom filters for ASP.NET MVC and Web API re
 # Docker
 ## Useful commands
 * Remove an image
+```
 docker image rm <image id>
+```
 * Cleanup unused images
+```
 docker image prune
+```
 * Cleanup stopped containers
+```
 docker container prune
+```
+* Build an image
+```
+docker build -t <repo name> .
+```
+where -t specifies tag and the dot (.) specifies the path of the directory to use
+
