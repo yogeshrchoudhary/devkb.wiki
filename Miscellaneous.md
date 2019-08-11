@@ -4,7 +4,7 @@ Filter overrides only work on IActionFilter, IExceptionFilter, IAuthorizationFil
 ## Custom filters for MVC vs Web API 
 Base classes for creating your own custom filters for ASP.NET MVC and Web API reside in different namespaces and have different method signatures. For MVC you need to use the System.Web.Mvc namespace while for Web API you need to use the System.Web.Http.Filters namespace.
 
-#Docker
+# Docker
 ## Useful commands
 * Remove an image
 docker image rm <image id>
