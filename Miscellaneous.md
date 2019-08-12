@@ -24,3 +24,8 @@ docker build -t <repo name> .
 ```
 where -t specifies tag and the dot (.) specifies the path of the directory to use
 
+# Azure
+* Get app insight based on key
+```
+Get-AzureRmResource -ExpandProperties -ResourceType "microsoft.insights/components" | select -ExpandProperty Properties | select name, instrumentationkey
+```
