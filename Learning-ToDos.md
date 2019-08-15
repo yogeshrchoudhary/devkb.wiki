@@ -9,6 +9,7 @@
 * [ARM deployment](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-manager-quickstart-create-templates-use-the-portal)
 * [Export App Insights data to SQL configuration](https://docs.microsoft.com/en-us/azure/azure-monitor/app/code-sample-export-sql-stream-analytics)
 * [Azure Architecture center](https://docs.microsoft.com/en-gb/azure/architecture/)
+* Useful for building .Net core microservices - covers E2E concepts from creating container images to deploying them - Refer to >> [AKS tutorials](https://docs.microsoft.com/en-us/azure/aks/tutorial-kubernetes-prepare-app)
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
