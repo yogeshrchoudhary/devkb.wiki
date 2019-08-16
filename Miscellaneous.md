@@ -4,6 +4,12 @@ Filter overrides only work on IActionFilter, IExceptionFilter, IAuthorizationFil
 ## Custom filters for MVC vs Web API 
 Base classes for creating your own custom filters for ASP.NET MVC and Web API reside in different namespaces and have different method signatures. For MVC you need to use the System.Web.Mvc namespace while for Web API you need to use the System.Web.Http.Filters namespace.
 
+# Microsoft test framework
+MSTestv2 uses vstest.console.exe as the test runner. MSTestv2 does not support Ordered Tests. However, Ordered Tests are useful for functional UI testing.
+However, to use ordered tests with vstest.console.exe you can create a .orderedtest file and provide the sequence of tests in there. This .orderedtest file can be provided as an input to vstest.console.exe.
+Also you need to reference Microsoft.VisualStudio.QualityTools.UnitTestFramework instead of Microsoft.VisualStudio.TestPlatform.TestFramework. Using both confuses vstest.console.exe (atleast it failed to discover tests in my case seems.)
+ 
+ 
 # Docker
 ## Useful commands
 * Remove an image
