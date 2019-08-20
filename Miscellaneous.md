@@ -33,7 +33,7 @@ docker container prune
 docker build -t <repo name> .
 ```
 where -t specifies tag and the dot (.) specifies the path of the directory to use
-## Info on containers using PowerShell/Azure CLI
+## PowerShell/Azure CLI commands
 * Display details about container registry
 ```
 az acr show --name <container registry name>
