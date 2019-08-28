@@ -42,11 +42,12 @@ az acr show --name <container registry name>
 ```
 Set-Alias -Name <new-name> -Value <old name>
 ```
-So for example to open notepad.exe via PowerShell, one would usually type in `notepad.exe` and press `Enter`&crarr;
+So for example to open notepad.exe via PowerShell, one would usually type in `notepad.exe` and press `Enter`&crarr;.
 To rename the command `notepad.exe` to `note`, you would use
 ```
 Set-Alias -Name note -Value notepad.exe
 ```
+That would allow you to open Notepad by simply typing in `note` and pressing `Enter`&crarr;.
 # Azure
 * Get app insight based on key
 ```
