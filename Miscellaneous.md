@@ -38,7 +38,15 @@ where -t specifies tag and the dot (.) specifies the path of the directory to us
 ```
 az acr show --name <container registry name>
 ```
-
+* Provide an alias name for a command
+```
+Set-Alias -Name <new-name> -Value <old name>
+```
+So for example to open notepad.exe via PowerShell, one would usually type in `notepad.exe` and press `Enter`&crarr;
+To rename the command `notepad.exe` to `note`, you would use
+```
+Set-Alias -Name note -Value notepad.exe
+```
 # Azure
 * Get app insight based on key
 ```
