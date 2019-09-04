@@ -39,6 +39,7 @@ docker run -d -p <a-valid-port-number>:5000 --name <whatever-registry-name> regi
 ```
 This will pull the Docker repository image for the default Docker 'registry' with label '2' and map localhost:<a-valid-port-number> to the containers port 5000.
 * Push an existing image to the locally hosted registry
+
 Step 1: Tag the image for the local registry
 ```
 docker tag <image that was built> localhost:<port-you-mapped>/<new-image-name>
