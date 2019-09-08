@@ -48,7 +48,10 @@ Step 2: Push the image to the registry
 ```
 docker push localhost:<port-you-mapped>/<new-image-name>
 ```
-
+* Simple way to validate your Kubernetes deployment file
+```
+kubectl apply --validate=true --dry-run=true --filename=<path to your deployment.yaml file>
+```
 ## PowerShell/Azure CLI commands
 * Display details about Azure container registry
 ```
