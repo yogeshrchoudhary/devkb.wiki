@@ -41,7 +41,7 @@ kubectl apply --validate=true --dry-run=true --filename=<path to your deployment
 ```
 az acr login --name <registry-name>
 ```
-where `<registry-name>` is the name of the registry excluding the azurecr.io suffix.
+where `<registry-name>` is the name of the registry excluding the `azurecr.io` suffix.
 
 * Display details about Azure container registry
 ```
