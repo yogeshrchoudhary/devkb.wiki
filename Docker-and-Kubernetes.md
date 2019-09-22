@@ -32,6 +32,11 @@ Step 2: Push the image to the registry
 ```
 docker push localhost:<port-you-mapped>/<new-image-name>
 ```
+* List docker images sorted by their IDs
+```
+docker image ls --format "{{.ID}}\t{{.Repository}}\t{{.Tag}}\t{{.CreatedSince}}\t{{.Size}}" | Sort-Object
+```
+Note, `Sort-Object` is a PowerShell cmdlet. The above command produces a tab separated list of images sorted by the image `ID`.
 * Simple way to validate your Kubernetes deployment file
 ```
 kubectl apply --validate=true --dry-run=true --filename=<path to your deployment.yaml file>
