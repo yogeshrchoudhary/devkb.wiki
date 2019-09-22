@@ -1,5 +1,3 @@
-# Docker and Kubernetes notes
-
 # Docker
 ## Useful commands
 * Remove an image
