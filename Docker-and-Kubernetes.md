@@ -1,12 +1,5 @@
 # Docker and Kubernetes notes
 
-## Useful commands
-* To login into AKS registry via Azure CLI PowerShell use
-```
-az acr login --name <registry-name>
-```
-where `<registry-name>` is the name of the registry excluding the azurecr.io suffix.
-
 # Docker
 ## Useful commands
 * Remove an image
@@ -46,6 +39,12 @@ docker push localhost:<port-you-mapped>/<new-image-name>
 kubectl apply --validate=true --dry-run=true --filename=<path to your deployment.yaml file>
 ```
 ## PowerShell/Azure CLI commands
+* To login into AKS registry via Azure CLI PowerShell use
+```
+az acr login --name <registry-name>
+```
+where `<registry-name>` is the name of the registry excluding the azurecr.io suffix.
+
 * Display details about Azure container registry
 ```
 az acr show --name <container registry name>
