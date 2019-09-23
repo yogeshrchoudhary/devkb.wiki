@@ -12,6 +12,7 @@
 * Useful for building .Net core microservices - covers E2E concepts from creating container images to deploying them - Refer to >> [AKS tutorials](https://docs.microsoft.com/en-us/azure/aks/tutorial-kubernetes-prepare-app)
 * [OpenID Connect flows](https://www.youtube.com/watch?v=WVCzv50BslE)
 * [PowerShell for programmers](https://blogs.msdn.microsoft.com/koryt/2018/01/04/powershell-for-programmers-a-quick-start-guide/)
+* [TDD in AngularJS](https://tech.transferwise.com/angularjs-tdd/)
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
