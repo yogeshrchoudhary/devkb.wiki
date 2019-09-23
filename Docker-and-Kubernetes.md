@@ -72,7 +72,7 @@ Set-Alias -Name note -Value notepad.exe
 ```
 That would allow you to open Notepad by simply typing in `note` and pressing `Enter`&crarr;.
 
-#References
+# References
 * [PluralSight course](https://app.pluralsight.com/library/courses/azure-container-service-big-picture/table-of-contents)
 * [Mark Heath's Docker tutorial](https://youtu.be/7CnXXpOz1MU)
 * [Azure Kubernetes Services - Online workshop](https://aksworkshop.io/)
