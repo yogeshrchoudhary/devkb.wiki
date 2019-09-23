@@ -57,6 +57,10 @@ az acr show --name <container registry name>
 az acr repository list -n <registry-name>
 ```
 Where `registry-name` is the name of the registry excluding the `azurecr.io` suffix.
+* Display all clusters in managed AKS
+```
+az aks list
+```
 * PowerShell tip: Provide an alias name for a command
 ```
 Set-Alias -Name <new-name> -Value <old name>
