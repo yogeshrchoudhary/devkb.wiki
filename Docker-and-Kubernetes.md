@@ -52,6 +52,11 @@ where `<registry-name>` is the name of the registry excluding the `azurecr.io` s
 ```
 az acr show --name <container registry name>
 ```
+* Display repositories in the ACR
+```
+az acr repository list -n <registry-name>
+```
+Where `registry-name` is the name of the registry excluding the `azurecr.io` suffix.
 * PowerShell tip: Provide an alias name for a command
 ```
 Set-Alias -Name <new-name> -Value <old name>
