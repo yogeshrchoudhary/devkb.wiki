@@ -13,6 +13,8 @@
 * [OpenID Connect flows](https://www.youtube.com/watch?v=WVCzv50BslE)
 * [PowerShell for programmers](https://blogs.msdn.microsoft.com/koryt/2018/01/04/powershell-for-programmers-a-quick-start-guide/)
 * [TDD in AngularJS](https://tech.transferwise.com/angularjs-tdd/)
+* [Interactive learning platform - Katacoda](https://www.katacoda.com/)
+
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
