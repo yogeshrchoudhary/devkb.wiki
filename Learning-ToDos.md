@@ -14,6 +14,7 @@
 * [PowerShell for programmers](https://blogs.msdn.microsoft.com/koryt/2018/01/04/powershell-for-programmers-a-quick-start-guide/)
 * [TDD in AngularJS](https://tech.transferwise.com/angularjs-tdd/)
 * [Interactive learning platform - Katacoda](https://www.katacoda.com/)
+* [AngularJS $log to App Insights](https://cmatskas.com/logging-with-angularjs-extending-the-built-in-logger/)
 
 
 **LIP**
