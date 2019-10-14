@@ -15,7 +15,7 @@
 * [TDD in AngularJS](https://tech.transferwise.com/angularjs-tdd/)
 * [Interactive learning platform - Katacoda](https://www.katacoda.com/)
 * [AngularJS $log to App Insights](https://cmatskas.com/logging-with-angularjs-extending-the-built-in-logger/)
-
+* [Targeting multiple .Net frameworks](https://weblog.west-wind.com/posts/2017/jun/22/multitargeting-and-porting-a-net-library-to-net-core-20#Using-Command-Line-Tools-to-Build-and-Test)
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
