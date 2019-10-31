@@ -17,6 +17,13 @@
 * [Interactive learning platform - Katacoda](https://www.katacoda.com/)
 * [AngularJS $log to App Insights](https://cmatskas.com/logging-with-angularjs-extending-the-built-in-logger/)
 * [Targeting multiple .Net frameworks](https://weblog.west-wind.com/posts/2017/jun/22/multitargeting-and-porting-a-net-library-to-net-core-20#Using-Command-Line-Tools-to-Build-and-Test)
+* OAuth2 and OpenID Connect flows explained on Oracle learning library
+	1) [OAuth Introduction and Terminology](https://youtu.be/zEysfgIbqlg)
+	2) [OAuth Grant Types](https://youtu.be/1ZX7554l8hY)
+	3) [OAuth Codes And Tokens](https://youtu.be/8CHpnTysVOo)
+	4) [OAuth Additional Grant Types](https://youtu.be/ZagAuU1MxWM)
+	5) [An Introduction To OpenID Connect](https://youtu.be/6DxRTJN1Ffo)
+	6) [OpenID Connect Flows](https://youtu.be/WVCzv50BslE)
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
