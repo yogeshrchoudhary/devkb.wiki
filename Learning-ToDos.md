@@ -25,7 +25,7 @@
 	5) [An Introduction To OpenID Connect](https://youtu.be/6DxRTJN1Ffo)
 	6) [OpenID Connect Flows](https://youtu.be/WVCzv50BslE)
 * [Load testing on Azure Portal](https://docs.microsoft.com/en-us/azure/devops/test/load-test/app-service-web-app-performance-test?view=azure-devops)
-* [Starting out with the ASP.NET Core React template](https://jonhilton.net/understanding-the-asp-net-react-template/)
+* [VS2019 Starting out with the ASP.NET Core React template](https://jonhilton.net/understanding-the-asp-net-react-template/)
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
