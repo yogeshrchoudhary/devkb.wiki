@@ -27,6 +27,7 @@
 * [Load testing on Azure Portal](https://docs.microsoft.com/en-us/azure/devops/test/load-test/app-service-web-app-performance-test?view=azure-devops)
 * [VS2019 Starting out with the ASP.NET Core React template](https://jonhilton.net/understanding-the-asp-net-react-template/)
 * [Guidance on Localizing Web APIs](https://damienbod.com/2014/03/20/web-api-localization/)
+* [Interesting blog post on correct usage of HttpClient in ASP.NET core](https://josefottosson.se/you-are-probably-still-using-httpclient-wrong-and-it-is-destabilizing-your-software/)
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
