@@ -30,6 +30,7 @@
 * [Interesting blog post on correct usage of HttpClient in ASP.NET core](https://josefottosson.se/you-are-probably-still-using-httpclient-wrong-and-it-is-destabilizing-your-software/)
 * [Static website using an Azure Blob storage - Scott Hanselman hands-on](https://www.youtube.com/watch?v=G_gDYlRBAZw)
 * [MS Team Bot](https://docs.microsoft.com/en-us/microsoftteams/platform/bots/how-to/create-a-bot-for-teams)
+* [JavaScript hoisting](https://scotch.io/tutorials/understanding-hoisting-in-javascript)
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
