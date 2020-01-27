@@ -31,7 +31,7 @@
 * [Static website using an Azure Blob storage - Scott Hanselman hands-on](https://www.youtube.com/watch?v=G_gDYlRBAZw)
 * [MS Team Bot](https://docs.microsoft.com/en-us/microsoftteams/platform/bots/how-to/create-a-bot-for-teams)
 * [JavaScript hoisting](https://scotch.io/tutorials/understanding-hoisting-in-javascript)
-* Azure IoT Hub + Raspberry PI + PowerBI (https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-live-data-visualization-in-power-bi)
+* [Azure IoT Hub + Raspberry PI + PowerBI](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-live-data-visualization-in-power-bi)
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
