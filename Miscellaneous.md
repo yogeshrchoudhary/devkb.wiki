@@ -24,6 +24,7 @@ Get-AzureRmResource -ExpandProperties -ResourceType "microsoft.insights/componen
   * [AZ-203: Developing Solutions for Microsoft Azure](https://www.microsoft.com/en-us/learning/exam-az-203.aspx)
 Nice poster [here](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE2PjDI)
 * Other goals - get certified, blog, immigrate
+* Useful script to test a website ARM template [here](../blob/master/deploymentTest.ps1)
 
 # RESTful APIs
 * Sample REST api to build a front end against - [here](https://reqres.in/)
