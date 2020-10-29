@@ -28,7 +28,7 @@ Nice poster [here](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE2
 
 # RESTful APIs
 * Sample REST api to build a front end against - [here](https://reqres.in/)
-* Another set of sample APIs - [HttpBin](httpbin.org)
+* Another set of sample APIs - [HttpBin](http://www.httpbin.org/)
 
 # Non-tech stuff
 * Useful tool for recording audio-video online - [here](https://www.cam-recorder.com/)
