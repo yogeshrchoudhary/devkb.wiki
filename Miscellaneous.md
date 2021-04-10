@@ -30,5 +30,11 @@ Nice poster [here](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE2
 * Sample REST api to build a front end against - [here](https://reqres.in/)
 * Another set of sample APIs - [HttpBin](http://www.httpbin.org/)
 
+# C#
+* Simple regex to validate an email address of the form abc.def@ghijk.lm
+```
+[a-z].[a-z]+[0-9]*@[\D]+\.\w{2}
+```
+
 # Non-tech stuff
 * Useful tool for recording audio-video online - [here](https://www.cam-recorder.com/)
