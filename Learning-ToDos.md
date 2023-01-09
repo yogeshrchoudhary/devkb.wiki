@@ -37,6 +37,7 @@
 * [Multi-tenant sub-domains on Azure Websites](https://azure.microsoft.com/es-mx/blog/azure-websites-and-wildcard-domains/)
 * [Azure User assigned managed identity to Key Vault using ARM](https://blog.abatishchev.ru/2019/07/08/how-to-create-user-assigned-managed-identity-key-vault-assign-access-policy-using-arm-template/)
 * [PowerShell with VS Code](https://dev.to/expertsinside/how-to-use-powershell-with-visual-studio-code-like-a-pro-475b)
+* [Sharing Cookies and Tokens between Owin and .Net core](https://long2know.com/2017/05/sharing-cookies-and-tokens-between-owin-and-net-core/)
 
 **LIP**
 * [HTTP triggered function using Visual Studio 2017](https://tutorials.visualstudio.com/first-azure-function/create-app)
