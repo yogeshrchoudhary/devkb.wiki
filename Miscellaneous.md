@@ -35,6 +35,14 @@ Nice poster [here](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RE2
 ```
 [a-z].[a-z]+[0-9]*@[\D]+\.\w{2}
 ```
+# Windows command line
+* Delete all matching sub-directories.</br>
+Go to the `root` directory and enter,
+```
+FOR /d /r . %d IN (obj) DO @IF EXIST "%d" rd /S /Q "%d"
+```
+This will delete all sub-directories named `obj`.
+
 
 # Non-tech stuff
 * Useful tool for recording audio-video online - [here](https://www.cam-recorder.com/)
